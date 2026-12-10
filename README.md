@@ -30,7 +30,7 @@ python detector.py
 
 El programa et demanarà el text del correu i mostrarà el resultat a la terminal.
 
-> ⚠️ A la terminal, `input()` només llegeix una línia. Si el correu té diversos paràgrafs, enganxa'l tot en una sola línia o fes servir la web.
+>  A la terminal, `input()` només llegeix una línia. Si el correu té diversos paràgrafs, enganxa'l tot en una sola línia o fes servir la web.
 
 ---
 
@@ -50,15 +50,15 @@ El detector revisa 9 indicadors. Cada indicador suma punts **una sola vegada**, 
 
 | Indicador | Què busca | Punts |
 |---|---|---|
-| 🔐 Sol·licita informació personal | «contrasenya», «dades bancàries», «número de targeta», «PIN», «DNI»... | **+30** |
-| 🔗 Enllaç escurçat | `bit.ly`, `tinyurl.com`, `t.co`, `is.gd` | **+25** |
-| ⏰ Missatges d'urgència | «urgent», «en 24 hores», «actua ara», «retingut», «caduca»... | **+20** |
-| 💶 Demana un pagament | «paga», «pagament», «taxa», o quantitats com «2,95 €» | **+20** |
-| 🎁 Promet un premi | «has guanyat», «premi», «sorteig»... | **+20** |
-| 🌐 Conté enllaços | Qualsevol adreça que comenci per `http://` o `https://` | **+15** |
-| 🕵️ Enllaç amb paraules sospitoses | Enllaços que contenen «login», «verifica», «actualitza», «pagament»... | **+15** |
-| 🔓 Enllaç sense connexió segura | Enllaços que comencen per `http://` en lloc de `https://` | **+10** |
-| 🏦 Esmenta una entitat o servei | «banc», «suport tècnic», «administrador», «PayPal», «Netflix»... | **+10** |
+|  Sol·licita informació personal | «contrasenya», «dades bancàries», «número de targeta», «PIN», «DNI»... | **+30** |
+|  Enllaç escurçat | `bit.ly`, `tinyurl.com`, `t.co`, `is.gd` | **+25** |
+|  Missatges d'urgència | «urgent», «en 24 hores», «actua ara», «retingut», «caduca»... | **+20** |
+|  Demana un pagament | «paga», «pagament», «taxa», o quantitats com «2,95 €» | **+20** |
+|  Promet un premi | «has guanyat», «premi», «sorteig»... | **+20** |
+|  Conté enllaços | Qualsevol adreça que comenci per `http://` o `https://` | **+15** |
+|  Enllaç amb paraules sospitoses | Enllaços que contenen «login», «verifica», «actualitza», «pagament»... | **+15** |
+|  Enllaç sense connexió segura | Enllaços que comencen per `http://` en lloc de `https://` | **+10** |
+|  Esmenta una entitat o servei | «banc», «suport tècnic», «administrador», «PayPal», «Netflix»... | **+10** |
 
 **Per què aquests punts?**
 
@@ -118,7 +118,7 @@ Com que és un sistema basat en **regles fixes**, té limitacions:
 
 Els filtres professionals (com els de Gmail o Outlook) combinen regles com aquestes amb **intel·ligència artificial** entrenada amb milions de correus, a més de comprovar la reputació dels remitents i dels dominis.
 
-> ⚠️ **Important:** un resultat de risc baix **no garanteix** que el correu sigui segur. Davant del dubte, no cliquis cap enllaç i contacta directament amb l'entitat pels canals oficials.
+>  **Important:** un resultat de risc baix **no garanteix** que el correu sigui segur. Davant del dubte, no cliquis cap enllaç i contacta directament amb l'entitat pels canals oficials.
 
 ---
 
