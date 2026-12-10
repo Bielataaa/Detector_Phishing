@@ -32,7 +32,7 @@ El programa et demanarà el text del correu i mostrarà el resultat a la termina
 
 >  A la terminal, `input()` només llegeix una línia. Si el correu té diversos paràgrafs, enganxa'l tot en una sola línia o fes servir la web.
 
----
+
 
 ## En què es basa la detecció
 
@@ -78,7 +78,7 @@ Se sumen els punts (amb un màxim de 100) i es classifica el correu:
 | 30 – 59 | 🟠 **RISC MITJÀ** |
 | 0 – 29 | 🟢 **RISC BAIX** |
 
----
+
 
 ## Millores per evitar errors
 
@@ -90,7 +90,7 @@ El detector busca **paraules senceres**. Així «banc» no es detecta dins de «
 
 Els correus legítims sovint avisen: *«Mai et demanarem la contrasenya»*. Per no confondre aquest avís amb una petició de dades, les frases que contenen expressions com «mai et demanarem», «no et demanarem» o «no comparteixis» **no compten** com a sol·licitud d'informació personal.
 
----
+
 
 ## Exemple
 
@@ -104,7 +104,7 @@ Els correus legítims sovint avisen: *«Mai et demanarem la contrasenya»*. Per 
 | Enllaç escurçat (`is.gd`) | +25 |
 | **Total** | **80 → 🔴 RISC ALT** |
 
----
+
 
 ## Limitacions
 
@@ -118,9 +118,8 @@ Com que és un sistema basat en **regles fixes**, té limitacions:
 
 Els filtres professionals (com els de Gmail o Outlook) combinen regles com aquestes amb **intel·ligència artificial** entrenada amb milions de correus, a més de comprovar la reputació dels remitents i dels dominis.
 
->  **Important:** un resultat de risc baix **no garanteix** que el correu sigui segur. Davant del dubte, no cliquis cap enllaç i contacta directament amb l'entitat pels canals oficials.
+>  **Important:** un resultat de risc baix **no garanteix** que el correu sigui segur. Davant del dubte, no cliquis cap enllaç i contacta directament amb l'entitat pels canals oficials.ç
 
----
 
 ## Estructura del projecte
 
@@ -134,7 +133,7 @@ Detector_Phishing/
 
 `detector.py` i `index.html` fan servir **exactament les mateixes regles**. Si es modifiquen les llistes de paraules en un fitxer, cal fer el mateix canvi a l'altre.
 
----
+
 
 ## Tecnologies
 
@@ -142,6 +141,6 @@ Detector_Phishing/
 - **HTML, CSS i JavaScript**: pàgina web sense dependències externes.
 - **GitHub Pages**: publicació de la web.
 
----
 
-*Projecte educatiu. Tots els correus d'exemple són ficticis.*
+
+
